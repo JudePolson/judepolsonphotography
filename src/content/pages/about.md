@@ -5,8 +5,6 @@ portrait: ./jude.jpg
 portraitAlt: "Jude Polson standing on a ridge above a wide river valley, holding a camera with a telephoto lens"
 ---
 
-DRAFT — Jude, this is a starting point. Rewrite all of it in your own words.
-
 I'm Jude. I'm thirteen and I photograph wild animals, mostly birds.
 
 I shoot with a Canon and a telephoto lens. Most of what I do is figuring out
